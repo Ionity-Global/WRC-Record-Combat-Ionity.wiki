@@ -2,7 +2,7 @@
 
 - [[Home]]
 - [[Installation]]
-- [[In-Game Guide]]
+- [[In Game Guide]]
 - [[Recorder Guide]]
 - [[Death Cam and AFK]]
 - [[How It Works]]
