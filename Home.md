@@ -22,7 +22,7 @@ The recorder only reads screen pixels. It never reads game memory, injects code,
 ## Start here
 
 1. [[Installation]] — addon + recorder in two minutes
-2. [[In-Game Guide]] — the round button, clips panel, settings, keybinds, `/wrc` commands
+2. [[In Game Guide]] — the round button, clips panel, settings, keybinds, `/wrc` commands
 3. [[Recorder Guide]] — the recorder window, `config.json`, command-line switches
 4. [[Death Cam and AFK]] — how death and AFK clips work
 5. [[How It Works]] — the beacon protocol, trigger logic and encoder auto-attune
